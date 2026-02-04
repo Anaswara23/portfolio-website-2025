@@ -1,704 +1,659 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Anaswara Raghuthaman - Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anaswara Raghuthaman | Software Engineer</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
-    rel="stylesheet"
-  />
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
 
-  <link rel="stylesheet" href="styles.css" />
-
-  <script src="https://cdn.jsdelivr.net/npm/three@0.152.2/build/three.min.js"></script>
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-  <div class="macbook-container">
-    <div class="macbook-screen">
-      <div class="macbook-camera"></div>
-      <div class="screen-content">
-        
-        <header>
-          <nav class="navbar">
-            <div class="browser-controls">
-              <span class="dot red"></span>
-              <span class="dot yellow"></span>
-              <span class="dot green"></span>
-            </div>
-            <div class="nav-links">
-              <a href="#intro">Home</a>
-              <a href="#about">About</a>
-              <a href="AnaswaraRaghuthaman_Resume_2025.pdf" target="_blank" rel="noopener">Resume</a>
-              <a href="#projects">Projects</a>
-              <a href="#testimonials">Testimonials</a>
-              <a href="#achievements">Achievements</a>
-              <a href="#contact">Contact</a>
-            </div>
-          </nav>
-        </header>
+    <!-- Custom Cursor elements -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
 
-        <section id="intro" class="intro-section">
-          <div class="terminal-window">
-            <div class="terminal-header">
-              <div class="terminal-controls">
-                <span class="dot red"></span>
-                <span class="dot yellow"></span>
-                <span class="dot green"></span>
-              </div>
-              <div class="terminal-title">anaswara@portfolio:~</div>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">ANASWARA R.</div>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#work-experience">Experience</a>
+            <a href="#projects">Work</a>
+            <a href="#blogs">Blogs</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-section">
+        <p class="hero-sub">HELLO, I AM</p>
+        <h1 class="hero-title">ANASWARA<br><span>RAGHUTHAMAN</span></h1>
+        <p class="hero-desc">
+            An innovative Software Engineer and AI enthusiast building scalable, full-stack solutions.
+            Transforming complex problems into elegant, interactive experiences.
+        </p>
+        <div class="scroll-indicator">
+            SCROLL TO EXPLORE
+        </div>
+    </header>
+
+    <!-- Main Content Wrapper -->
+    <main>
+
+        <!-- Top Bento Grid (Profile, About, Skills, Socials) -->
+        <section class="bento-section" id="about">
+            <div class="bento-grid">
+
+                <!-- 1. VISUAL IDENTITY (The Anchor) -->
+                <div class="card card-profile">
+                    <img src="AnaswaraRaghuthaman_BuildWithAI_StartupDay_05.png (1).png" alt="Anaswara Raghuthaman">
+                    <div class="profile-overlay">
+                        <div class="social-row">
+                            <a href="https://linkedin.com/in/anaswara-r" target="_blank" aria-label="LinkedIn">IN</a>
+                            <a href="https://github.com/Anaswara23" target="_blank" aria-label="GitHub">GH</a>
+                            <a href="mailto:anaswararaghu@gmail.com" aria-label="Email">@</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. THE 6-SECOND SCAN (The Signal) -->
+                <div class="card card-scan">
+
+                    <div class="scan-header">
+                        <h2 class="scan-title">Software Engineer <span class="accent-text">& AI Specialist</span></h2>
+                        <div class="scan-status">
+                            <span class="pulsing-dot-large"></span>
+                            Available May 2026
+                        </div>
+                    </div>
+
+                    <p class="scan-subtitle">
+                        M.S. in CS @ GWU & Technica '25 Winner. <br>
+                        Building scalable, user-centric solutions with 3+ years of experience.
+                    </p>
+
+                    <div class="scan-grid">
+
+                        <!-- Location & Intent -->
+                        <div class="scan-col">
+                            <span class="scan-label">Logistics</span>
+                            <div class="scan-val">
+                                📍 Washington, DC <span style="color:#777; font-size:0.9rem;">(Open to Relo)</span> <br>
+                                Seeking Full-Time Roles
+                            </div>
+                        </div>
+
+                        <!-- Target Roles -->
+                        <div class="scan-col">
+                            <span class="scan-label">Targeting</span>
+                            <div class="scan-val">
+                                Software Engineer, Full Stack Dev,<br>
+                                Machine Learning Engineer
+                            </div>
+                        </div>
+
+                        <!-- Tech Stack - Visual Horizontal Row -->
+                        <div class="scan-col full">
+                            <span class="scan-label">Technical Arsenal</span>
+                            <div class="tech-ticker">
+                                <span>Python</span>
+                                <span>Java</span>
+                                <span>React.js</span>
+                                <span>Node.js</span>
+                                <span>AWS</span>
+                                <span>Flutter</span>
+                                <span>PostgreSQL</span>
+                                <span>Docker</span>
+                                <span>TensorFlow</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
             </div>
-            <div class="terminal-body">
-              <div class="terminal-line">
-                <span class="prompt">$</span>
-                <span class="command typing-animation">whoami</span>
-              </div>
-              <div class="terminal-output">
-                <div class="output-line">Anaswara Raghuthaman</div>
-                <div class="output-line">Software Engineer | Problem Solver | Tech Enthusiast</div>
-              </div>
-              <div class="terminal-line">
-                <span class="prompt">$</span>
-                <span class="command">cat skills.txt</span>
-              </div>
-              <div class="terminal-output skill-tags">
-                <span class="skill-tag" data-color="blue">C++</span>
-                <span class="skill-tag" data-color="green">Python</span>
-                <span class="skill-tag" data-color="purple">React</span>
-                <span class="skill-tag" data-color="orange">Node.js</span>
-                <span class="skill-tag" data-color="pink">WordPress</span>
-                <span class="skill-tag" data-color="cyan">AWS</span>
-                <span class="skill-tag" data-color="yellow">SQL</span>
-                <span class="skill-tag" data-color="red">Java</span>
-              </div>
-              <div class="terminal-line">
-                <span class="prompt">$</span>
-                <span class="command">echo $PASSION</span>
-              </div>
-              <div class="terminal-output">
-                <div class="output-line">"Building scalable applications that make a difference"</div>
-              </div>
-              <div class="terminal-line interactive-line">
-                <span class="prompt">$</span>
-                <span class="cursor-blink">_</span>
-              </div>
-            </div>
-          </div>
         </section>
 
-        <section id="about">
-          <h3>About Me</h3>
-          <div class="about-content">
-            <div class="profile-card">
-              <img
-                src="Profile picture.JPG"
-                alt="Anaswara Raghuthaman"
-                class="profile-pic"
-              />
-              <div class="profile-info">
-                <h4>Anaswara Raghuthaman</h4>
-                <p class="profile-role">Software Engineer</p>
-                <div class="profile-stats">
-                  <div class="stat">
-                    <span class="stat-number">5+</span>
-                    <span class="stat-label">Internships</span>
-                  </div>
-                  <div class="stat">
-                    <span class="stat-number">10+</span>
-                    <span class="stat-label">Projects</span>
-                  </div>
-                  <div class="stat">
-                    <span class="stat-number">3</span>
-                    <span class="stat-label">Awards</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-            
-            <div class="right-side-content">
-              <div class="about-text">
-                <p>
-                  Hey there! I'm Anaswara Raghuthaman, a detail-oriented software engineer who loves 
-                  building scalable web applications and exploring cutting-edge technologies. 
-                  From crafting sleek front-end interfaces to designing robust back-end 
-                  architectures, I enjoy every step of the development process.
-                </p>
-                <p>
-                  When I'm not coding, you'll find me making new friends, vlogging or travelling to a new place!
-                </p>
-              </div>
-              
-              <div class="hackathon-celebration-box">
-                <div class="confetti-container">
-                  <div class="confetti"></div>
-                  <div class="confetti"></div>
-                  <div class="confetti"></div>
-                  <div class="confetti"></div>
-                  <div class="confetti"></div>
-                  <div class="confetti"></div>
-                  <div class="confetti"></div>
-                  <div class="confetti"></div>
-                  <div class="confetti"></div>
-                  <div class="confetti"></div>
-                </div>
-                <div class="hackathon-content">
-                  <div class="hackathon-icon">🏆</div>
-                  <h4>Hackathon Winner</h4>
-                  <p class="hackathon-event">Technica 2025 for BarterBrAIn</p>
-                  <p class="hackathon-description">The world's largest hackathon celebrating underrepresented genders</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section id="work-experience">
-          <h3>Work Experience</h3>
-          <p class="work-intro">
-            I enjoy working on challenging projects with talented people!
-          </p>
-        
-          <div class="timeline-container">
-            <div class="timeline-item">
-              <div class="timeline-icon">
-                <img src="https://www.iaff.org/wp-content/uploads/2024/02/iaff-logo-fullcolor-Print-2-240x240.png" alt="Company Logo" />
-              </div>
-              <div class="timeline-content-wrapper">
-                <div class="timeline-content">
-                  <span class="timeline-date">June 2025 - Aug 2025</span>
-                  <h4>WordPress Developer <span>@ International Association of Fire Fighters</span></h4>
-                  <ul>
-                    <li>Translated and updated 500+ multilingual pages (French & Spanish) and fixed layouts for 700+ news pages, improving accessibility, consistency, and SEO compliance.</li>
-                    <li>Researched search keywords (Google Trends + Excel visualizations) to optimize WEP & GPO site performance.</li>
-                    <li>Developed the <a href="https://www.iaff.org/apprenticeship/" target="_blank">IAFF Fire and EMS Apprenticeship Program</a> webpage and supported WordPress site maintenance.</li>
-                  </ul>
-                </div>
-                <div class="timeline-slideshow">
-                  <div class="slideshow-image active" style="background-image: url('IAFF\ Day\ 1.jpg');"></div>
-                  <div class="slideshow-image" style="background-image: url('IAFF\ Office.png');"></div>
-                </div>
-              </div>
-            </div>
-
-            <div class="timeline-item">
-              <div class="timeline-icon">
-                <img src="https://cdn.freelogovectors.net/wp-content/uploads/2023/06/gw_george-washington-university_logo-freelogovectors.net_.png" alt="Company Logo" />
-              </div>
-              <div class="timeline-content-wrapper">
-                <div class="timeline-content">
-                  <span class="timeline-date">Nov 2024 - Present</span>
-                  <h4>Technical Assistant - II <span>@ The George Washington University</span></h4>
-                  <ul>
-                    <li>Deliver technical support to over 25,000 students and staff.</li>
-                    <li>Resolve network, hardware, and software issues while managing assets, user accounts, OS imaging, and installations.</li>
-                    <li>Monitor IT support tickets using real-time dashboards, analyzing trends to enhance response times and improve service delivery.</li>
-                  </ul>
-                </div>
-                <div class="timeline-slideshow">
-                  <div class="slideshow-image active" style="background-image: url('GW\ LAW\ IT\ Day\ 1.png');"></div>
-                  <div class="slideshow-image" style="background-image: url('GW\ IT\ Fix.jpeg');"></div>
-                  <div class="slideshow-image" style="background-image: url('GW\ IT\ Mess.png');"></div>
-                  <div class="slideshow-image" style="background-image: url('GW\ IT\ Recognition.jpg');"></div>
-                </div>
-              </div>
-            </div>
-        
-            <div class="timeline-item">
-              <div class="timeline-icon">
-                <img src="https://www.portaone.com/wp-content/uploads/2022/09/Logo-Oracle-1.webp" alt="Company Logo" />
-              </div>
-              <div class="timeline-content-wrapper">
-                <div class="timeline-content">
-                  <span class="timeline-date">Jul 2023 - Jul 2024</span>
-                  <h4>Configuration Analyst <span>@ Oracle</span></h4>
-                  <ul>
-                    <li>Configured and deployed Cerner Millennium Tools for Enterprise Scheduling Management (ESM) solutions, supporting successful go-lives for healthcare clients across the UK, Australia, and the Middle East.</li>
-                    <li>Performed data preparation, analysis, and system configuration, identifying and resolving software bugs to reduce post-go-live issues by 20%.</li>
-                    <li>Executed build audit testing and utilized tools such as MS Excel, Bedrock, SchTools, DiscernVisualDeveloper, CoreCodeBuilder, and PuTTY to streamline workflows, improving task efficiency by 15%.</li>
-                    <li>Recognized with the <b>'Seamless Execution Award'</b> during Customer Service Week 2023 for delivering exceptional performance in high-pressure scenarios.</li>
-                  </ul>
-                </div>
-                <div class="timeline-slideshow">
-                  <div class="slideshow-image active" style="background-image: url('Oracle\ Award.png');"></div>
-                  <div class="slideshow-image" style="background-image: url('Award.JPG');"></div>
-                  <div class="slideshow-image" style="background-image: url('Oracle\ me.jpeg');"></div>
-                </div>
-              </div>
-            </div>
-        
-            <div class="timeline-item">
-              <div class="timeline-icon">
-                <img src="https://www.portaone.com/wp-content/uploads/2022/09/Logo-Oracle-1.webp" alt="Company Logo" />
-              </div>
-              <div class="timeline-content-wrapper">
-                <div class="timeline-content">
-                  <span class="timeline-date">Jan 2023 - Jul 2023</span>
-                  <h4>System Intern <span>@ Oracle</span></h4>
-                  <ul>
-                    <li>Assisted with troubleshooting, configuring systems, and providing technical support for software integrations and UK projects.</li>
-                    <li>Collaborated with cross-functional teams ensuring optimized workflows and improved service.</li>
-                    <li>Tools: MS Excel, SchTools, DiscernVisualDeveloper, SchapptBook, Putty, TechPortal, TCompare, Jira, securelink.</li>
-                  </ul>
-                </div>
-                <div class="timeline-slideshow">
-                  <div class="slideshow-image active" style="background-image: url('Cerner\ Day\ 1.jpeg');"></div>
-                  <div class="slideshow-image" style="background-image: url('Oracle\ Internship\ Letter.png');"></div>
-                  <div class="slideshow-image" style="background-image: url('https://images.unsplash.com/photo-1556155092-8707de31f9c4?w=400&h=300&fit=crop');"></div>
-                </div>
-              </div>
-            </div>
-        
-            <div class="timeline-item">
-              <div class="timeline-icon">
-                <img src="https://media.instahyre.com/images/profile/base/employer/3419/eae62a851d/logo_round_blue.webp" alt="Company Logo" />
-              </div>
-              <div class="timeline-content-wrapper">
-                <div class="timeline-content">
-                  <span class="timeline-date">Jun 2022 - Jul 2022</span>
-                  <h4>Software Engineer Intern <span>@ Betsol</span></h4>
-                  <ul>
-                    <li>Built real-time proctoring capabilities for online tests using AWS S3 in the Swiftcode app, ensuring better exam monitoring.</li>
-                    <li>Devised browser compatibility features using Java in Play framework to enhance user experience across platforms.</li>
-                  </ul>
-                </div>
-                <div class="timeline-slideshow">
-                  <div class="slideshow-image active" style="background-image: url('Betsol.png');"></div>
-                  <div class="slideshow-image" style="background-image: url('Betsol\ team.jpg');"></div>
-                  <div class="slideshow-image" style="background-image: url('Betsol\ Office.jpeg');"></div>
-                  <div class="slideshow-image" style="background-image: url('Betsol\ last\ day.jpg');"></div>
-                </div>
-              </div>
-            </div>
-
-            <div class="timeline-item">
-              <div class="timeline-icon">
-                <img src="https://miro.medium.com/v2/resize:fit:200/1%2AzUk9tVv_7kOqbhqUdkxFLQ.png" alt="Company Logo" />
-              </div>
-              <div class="timeline-content-wrapper">
-                <div class="timeline-content">
-                  <span class="timeline-date">May 2021 - Jun 2021</span>
-                  <h4>Web Development Intern <span>@ The Sparks Foundation</span></h4>
-                  <ul>
-                    <li>Built a responsive payment gateway with seamless transactions and automated email receipts.</li>
-                    <li>Used JavaScript frameworks, Bootstrap, HTML5, and CSS3 for performance and mobile compatibility.</li>
-                    <li>Mentored 5+ developers through pair programming to improve code quality and collaboration.</li>
-                  </ul>
-                </div>
-                <div class="timeline-slideshow">
-                  <div class="slideshow-image active" style="background-image: url('TSF.jpg');"></div>
-                  <div class="slideshow-image" style="background-image: url('Payment_Gateway_Diagram.jpg');"></div>
-                  <div class="slideshow-image" style="background-image: url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=400&h=300&fit=crop');"></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section id="achievements">
-          <h3>Achievements & Leadership</h3>
-          
-          <div class="achievements-grid">
-            <div class="achievement-card awards">
-              <div class="achievement-icon">🏆</div>
-              <h4>Awards</h4>
-              <div class="achievement-list">
-                
-                <div class="achievement-item">
-                  <div class="achievement-name">SEAS Dean's Award</div>
-                  <div class="achievement-org">George Washington University</div>
-                  <p>Acknowledged for academic excellence with 50% scholarship for outstanding performance in Computer Science program</p>
-                </div>
-                <div class="achievement-item">
-                  <div class="achievement-name">Seamless Execution Award</div>
-                  <div class="achievement-org">Oracle - Customer Service Week 2023</div>
-                  <p>Recognized for delivering exceptional performance in high-pressure scenarios during critical international project deployments</p>
-                </div>
-                <div class="achievement-item">
-                  <div class="achievement-name">Academic Excellence</div>
-                  <div class="achievement-org">George Washington University</div>
-                  <p>Maintained high GPA while working full-time and contributing to multiple research projects</p>
-                </div>
-                <div class="achievement-item">
-                  <div class="achievement-name">Innovation Recognition</div>
-                  <div class="achievement-org">Hackathon Participation</div>
-                  <p>Developed award-winning AI solutions in multiple hackathons including Capital One's Nessie API challenge</p>
-                </div>
-              </div>
-            </div>
-
-            
-            <div class="achievement-card leadership">
-              <div class="achievement-icon">👥</div>
-              <h4>Leadership</h4>
-              <div class="achievement-list">
-                <div class="achievement-item">
-                  <div class="achievement-name">Team Mentor</div>
-                  <div class="achievement-org">The Sparks Foundation</div>
-                  <p>Mentored 5+ developers through pair programming sessions and code review processes</p>
-                </div>
-                <div class="achievement-item">
-                  <div class="achievement-name">Project Lead</div>
-                  <div class="achievement-org">Oracle Configuration Team</div>
-                  <p>Led multiple concurrent international projects across UK, Australia, and Middle East with cross-functional teams</p>
-                </div>
-                <div class="achievement-item">
-                  <div class="achievement-name">Student Organization Leader</div>
-                  <div class="achievement-org">George Washington University</div>
-                  <p>Organized tech talks and workshops for 100+ students, fostering community learning and development</p>
-                </div>
-                <div class="achievement-item">
-                  <div class="achievement-name">Initiative Driver</div>
-                  <div class="achievement-org">Oracle International Team</div>
-                  <p>Spearheaded process improvement initiatives resulting in 20% reduction in deployment time</p>
-                </div>
-                <div class="achievement-item">
-                  <div class="achievement-name">Knowledge Sharing</div>
-                  <div class="achievement-org">Technical Communities</div>
-                  <p>Regular contributor to tech blogs and community forums, sharing expertise in full-stack development</p>
-                </div>
-              </div>
-            </div>
-
-            <div class="achievement-card experience">
-              <div class="achievement-icon">💼</div>
-              <h4>Key Experience</h4>
-              <div class="achievement-list">
-                <div class="achievement-item">
-                  <div class="achievement-name">Global Impact</div>
-                  <div class="achievement-org">Healthcare & Education Sectors</div>
-                  <p>Supported 25,000+ users across multiple countries with mission-critical applications</p>
-                </div>
-                <div class="achievement-item">
-                  <div class="achievement-name">Technical Excellence</div>
-                  <div class="achievement-org">Full-Stack Development</div>
-                  <p>Delivered solutions reducing issues by 20% and improving efficiency by 15% across all deployed systems</p>
-                </div>
-                <div class="achievement-item">
-                  <div class="achievement-name">Research Contributions</div>
-                  <div class="achievement-org">NLP & AI Projects</div>
-                  <p>Contributed to International Development Bank sponsored research using BERT transformers for document analysis</p>
-                </div>
-                <div class="achievement-item">
-                  <div class="achievement-name">Cross-Cultural Collaboration</div>
-                  <div class="achievement-org">International Teams</div>
-                  <p>Successfully managed teams across different time zones and cultural contexts, ensuring seamless project delivery</p>
-                </div>
-                <div class="achievement-item">
-                  <div class="achievement-name">Technology Innovation</div>
-                  <div class="achievement-org">Modern Tech Stack</div>
-                  <p>Pioneered adoption of modern frameworks and best practices, improving code quality and maintainability</p>
-                </div>
-              </div>
-            </div>
-
-          </div>
-        </section>
-
+        <!-- Projects Section (Horizontal Scroll, All Projects) -->
+        <!-- Projects Section (Carousel) -->
         <section id="projects">
-          <h3>Projects</h3>
-          <div class="project-carousel">
-            <button class="nav-btn left-btn">&#10094;</button>
-            <div class="projects-wrapper">
-              <div class="projects-track">
+            <h3 style="text-align:center; font-size:2rem; margin:3rem 0; color:var(--accent);">Projects</h3>
 
-                <div class="project-card">
-                  <div class="project-card-inner">
-                  <img
-                    src="BarterBrAIn logo (1).png"
-                    alt="Project 6"
-                    class="project-image"
-                  />
-                  <div class="project-info">
-                    <h4>BarterBrAIn: Barter Better with AI</h4>
-                    <p>
-                      An AI-driven barter platform for students featuring smart item valuation, an AI negotiation coach, secure payment handling via Capital One Hackathon API (Nessie), and a clean liquid-glass UI built in Flutter.
-                    </p>
-                    <a href="https://github.com/Anaswara23/BarterBrAIn" target="_blank">GitHub</a>
-                  </div>
-                  </div>
-                </div>
+            <div class="project-carousel-container">
+                <button class="carousel-btn prev-btn" id="prevProject">❮</button>
 
-                <div class="project-card">
-                  <div class="project-card-inner">
-                  <img
-                    src="https://www.rappler.com/tachyon/r3-assets/FDCA54920797456FB491446F9E636CA6/img/3EF47701BA8E4AEBA48AD92CE2C28DFE/20200418-imf-world-bank.jpg"
-                    alt="Project 4"
-                    class="project-image"
-                  />
-                  <div class="project-info">
-                    <h4>Text Mining for Governance and Compliance</h4>
-                    <p>
-                      An International Development Bank (IDB) sponsored NLP project that flags risks and compliance issues in project documents using BERT transformers, NER, and topic modeling.
-                    </p>
-                  </div>
-                  </div>
-                </div>
+                <div class="project-track-container">
+                    <div class="project-track" id="projectTrack">
 
-                <div class="project-card">
-                  <div class="project-card-inner">
-                  <img
-                    src="Portfolio Website.png"
-                    alt="Project 5"
-                    class="project-image"
-                  />
-                  <div class="project-info">
-                    <h4>Portfolio Website</h4>
-                    <p>
-                      A modern MacBook-themed portfolio website featuring interactive terminal animations, smooth carousels, and dynamic scroll effects. <br>
-                      Tools: Vanilla HTML5, CSS3, JavaScript, EmailJS.
-                    </p>
-                    <a href="https://github.com/Anaswara23/myportfolio-website" target="_blank">GitHub</a>
-                  </div>
-                </div>
-                </div>
+                        <!-- 1. BarterBrAIn -->
+                        <div class="project-card-carousel">
+                            <img src="BarterBrain_Logo.png" alt="BarterBrAIn" class="project-image-carousel">
+                            <div class="project-info-carousel">
+                                <h4>AI-Powered Bartering Platform</h4>
+                                <p>An AI-driven barter platform for students featuring smart item valuation, an AI
+                                    negotiation coach, secure payment handling via Capital One Hackathon API (Nessie),
+                                    and a clean liquid-glass UI built in Flutter.</p>
+                                <a href="https://github.com/Anaswara23/BarterBrAIn" target="_blank">GitHub</a>
+                            </div>
+                        </div>
 
-                <div class="project-card">
-                  <div class="project-card-inner">
-                  <img
-                    src="https://cdn.dribbble.com/userupload/16584168/file/original-6d07ad4c58edb35144b9ca4d10050146.jpg?resize=752x&vertical=center"
-                    alt="Project 1"
-                    class="project-image"
-                  />
-                  <div class="project-info">
-                    <h4>Pawfect : Pet Social & Care App</h4>
-                    <p>
-                      iOS app connecting pet owners for socialization and personalized pet care, featuring location-based services and e-commerce. <br>
-                      Tools: Swift, Xcode, MVC Architecture, Firebase
-                    </p>
-                    <a href="https://github.com/Anaswara23/PAWFECT" target="_blank">GitHub</a>
-                  </div>
-                  </div>
-                </div>
+                        <!-- 2. Text Mining -->
+                        <div class="project-card-carousel">
+                            <img src="https://www.rappler.com/tachyon/r3-assets/FDCA54920797456FB491446F9E636CA6/img/3EF47701BA8E4AEBA48AD92CE2C28DFE/20200418-imf-world-bank.jpg"
+                                alt="Text Mining" class="project-image-carousel">
+                            <div class="project-info-carousel">
+                                <h4>Text Mining for Governance and Compliance</h4>
+                                <p>An International Development Bank (IDB) sponsored NLP project that flags risks and
+                                    compliance issues in project documents using BERT transformers, NER, and topic
+                                    modeling.</p>
+                                <a href="https://github.com/ichandan2151/text-guard" target="_blank">GitHub</a>
+                            </div>
+                        </div>
 
-                <div class="project-card">
-                  <div class="project-card-inner">
-                  <img
-                    src="AdoStrings.png"
-                    alt="Project 2"
-                    class="project-image"
-                  />
-                  <div class="project-info">
-                    <h4>AdoStrings : Private Social Network</h4>
-                    <p>
-                      Community platform for students and faculty, deployed at Christ University with 1000+ users. <br>
-                      Tools: Django, React.js, PostgreSQL, AWS
-                    </p>
-                    <a href="https://github.com/Anaswara23/AdoStrings-frontend" target="_blank">GitHub</a>
-                  </div>
-                  </div>
+                        <!-- 3. Portfolio Website -->
+                        <div class="project-card-carousel">
+                            <img src="Portfolio Website.png" alt="Portfolio" class="project-image-carousel">
+                            <div class="project-info-carousel">
+                                <h4>Portfolio Website</h4>
+                                <p>A modern MacBook-themed portfolio website featuring interactive terminal animations,
+                                    smooth carousels, and dynamic scroll effects.<br>Tools: Vanilla HTML5, CSS3,
+                                    JavaScript, EmailJS.</p>
+                                <a href="https://github.com/Anaswara23/myportfolio-website" target="_blank">GitHub</a>
+                            </div>
+                        </div>
+
+                        <!-- 4. Pawfect -->
+                        <div class="project-card-carousel">
+                            <img src="https://cdn.dribbble.com/userupload/16584168/file/original-6d07ad4c58edb35144b9ca4d10050146.jpg?resize=752x&vertical=center"
+                                alt="Pawfect" class="project-image-carousel">
+                            <div class="project-info-carousel">
+                                <h4>Pawfect : Pet Social & Care App</h4>
+                                <p>iOS app connecting pet owners for socialization and personalized pet care, featuring
+                                    location-based services and e-commerce.<br>Tools: Swift, Xcode, MVC Architecture,
+                                    Firebase</p>
+                                <a href="https://github.com/Anaswara23/PAWFECT" target="_blank">GitHub</a>
+                            </div>
+                        </div>
+
+                        <!-- 5. AdoStrings -->
+                        <div class="project-card-carousel">
+                            <img src="AdoStrings.png" alt="AdoStrings" class="project-image-carousel">
+                            <div class="project-info-carousel">
+                                <h4>AdoStrings : Private Social Network</h4>
+                                <p>Community platform for students and faculty, deployed at Christ University with 1000+
+                                    users.<br>Tools: Django, React.js, PostgreSQL, AWS</p>
+                                <a href="https://github.com/Anaswara23/AdoStrings-frontend" target="_blank">GitHub</a>
+                            </div>
+                        </div>
+
+                        <!-- 6. CropDoc -->
+                        <div class="project-card-carousel">
+                            <img src="CropDoc.jpg" alt="CropDoc" class="project-image-carousel">
+                            <div class="project-info-carousel">
+                                <h4>CropDoc : Tomato Disease Detection App</h4>
+                                <p>ML- and IoT-based mobile app in Kannada to identify tomato plant diseases for local
+                                    farmers.<br>Tools: Python, TensorFlow, IoT, Flask, Android Studio</p>
+                            </div>
+                        </div>
+
+                    </div>
                 </div>
 
-                <div class="project-card">
-                  <div class="project-card-inner">
-                  <img
-                    src="CropDoc.jpg"
-                    alt="Project 3"
-                    class="project-image"
-                  />
-                  <div class="project-info">
-                    <h4>CropDoc : Tomato Disease Detection App</h4>
-                    <p>
-                      ML- and IoT-based mobile app in Kannada to identify tomato plant diseases for local farmers. <br>
-                      Tools: Python, TensorFlow, IoT, Flask, Android Studio
-                    </p>
-                  </div>
-                  </div>
-                </div>
-          
-              </div>
+                <button class="carousel-btn next-btn" id="nextProject">❯</button>
             </div>
-            <button class="nav-btn right-btn">&#10095;</button>
-          </div>
         </section>
 
+        <!-- Full Width Work Experience Section (All 6 Roles) -->
+        <section id="work-experience">
+            <h3>Work Experience</h3>
+            <p class="work-intro">
+                I enjoy working on challenging projects with talented people!
+            </p>
+
+            <div class="timeline-container">
+                <!-- IAFF -->
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <img src="https://www.iaff.org/wp-content/uploads/2024/02/iaff-logo-fullcolor-Print-2-240x240.png"
+                            alt="IAFF Logo" />
+                    </div>
+                    <div class="timeline-content-wrapper">
+                        <div class="timeline-content">
+                            <span class="timeline-date">June 2025 - Aug 2025</span>
+                            <h4>WordPress Developer <span>@ International Association of Fire Fighters</span></h4>
+                            <ul>
+                                <li>Translated and updated 500+ multilingual pages (French & Spanish) and fixed layouts
+                                    for 700+ news pages.</li>
+                                <li>Researched search keywords (Google Trends) to optimize WEP & GPO site performance.
+                                </li>
+                                <li>Developed the IAFF Fire and EMS Apprenticeship Program webpage.</li>
+                            </ul>
+                        </div>
+                        <div class="timeline-slideshow">
+                            <div class="slideshow-image active" style="background-image: url('IAFF\ Day\ 1.jpg');">
+                            </div>
+                            <div class="slideshow-image" style="background-image: url('IAFF\ Office.png');"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- GWU -->
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <img src="https://cdn.freelogovectors.net/wp-content/uploads/2023/06/gw_george-washington-university_logo-freelogovectors.net_.png"
+                            alt="GWU Logo" />
+                    </div>
+                    <div class="timeline-content-wrapper">
+                        <div class="timeline-content">
+                            <span class="timeline-date">Nov 2024 - Present</span>
+                            <h4>Technical Assistant - II <span>@ The George Washington University</span></h4>
+                            <ul>
+                                <li>Deliver technical support to over 25,000 students and staff.</li>
+                                <li>Resolve network, hardware, and software issues while managing assets and user
+                                    accounts.</li>
+                                <li>Monitor IT support tickets using real-time dashboards to improve service delivery.
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="timeline-slideshow">
+                            <div class="slideshow-image active"
+                                style="background-image: url('GW\ LAW\ IT\ Day\ 1.png');"></div>
+                            <div class="slideshow-image" style="background-image: url('GW\ IT\ Fix.jpeg');"></div>
+                            <div class="slideshow-image" style="background-image: url('GW\ IT\ Mess.png');"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Oracle (Configuration Analyst) -->
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <img src="https://www.portaone.com/wp-content/uploads/2022/09/Logo-Oracle-1.webp"
+                            alt="Oracle Logo" />
+                    </div>
+                    <div class="timeline-content-wrapper">
+                        <div class="timeline-content">
+                            <span class="timeline-date">Jul 2023 - Jul 2024</span>
+                            <h4>Configuration Analyst <span>@ Oracle</span></h4>
+                            <ul>
+                                <li>Configured Cerner Millennium Tools for Enterprise Scheduling Management (ESM).</li>
+                                <li>Resolved software bugs to reduce post-go-live issues by 20%.</li>
+                                <li>Streamlined workflows using MS Excel, Bedrock, and DiscernVisualDeveloper.</li>
+                                <li>Received 'Seamless Execution Award' for exceptional high-pressure performance.</li>
+                            </ul>
+                        </div>
+                        <div class="timeline-slideshow">
+                            <div class="slideshow-image active" style="background-image: url('Oracle\ Award.png');">
+                            </div>
+                            <div class="slideshow-image" style="background-image: url('Award.JPG');"></div>
+                            <div class="slideshow-image" style="background-image: url('Oracle\ me.jpeg');"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Oracle (System Intern) -->
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <img src="https://www.portaone.com/wp-content/uploads/2022/09/Logo-Oracle-1.webp"
+                            alt="Oracle Logo" />
+                    </div>
+                    <div class="timeline-content-wrapper">
+                        <div class="timeline-content">
+                            <span class="timeline-date">Jan 2023 - Jul 2023</span>
+                            <h4>System Intern <span>@ Oracle</span></h4>
+                            <ul>
+                                <li>Assisted with troubleshooting, configuring systems, and providing technical support
+                                    for software integrations and UK projects.</li>
+                                <li>Collaborated with cross-functional teams ensuring optimized workflows and improved
+                                    service.</li>
+                                <li>Tools: MS Excel, SchTools, DiscernVisualDeveloper, SchapptBook, Putty, TechPortal,
+                                    TCompare, Jira, securelink.</li>
+                            </ul>
+                        </div>
+                        <div class="timeline-slideshow">
+                            <div class="slideshow-image active" style="background-image: url('Cerner\ Day\ 1.jpeg');">
+                            </div>
+                            <div class="slideshow-image"
+                                style="background-image: url('Oracle\ Internship\ Letter.png');"></div>
+                            <div class="slideshow-image"
+                                style="background-image: url('https://images.unsplash.com/photo-1556155092-8707de31f9c4?w=400&h=300&fit=crop');">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Betsol -->
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <img src="https://media.instahyre.com/images/profile/base/employer/3419/eae62a851d/logo_round_blue.webp"
+                            alt="Betsol Logo" />
+                    </div>
+                    <div class="timeline-content-wrapper">
+                        <div class="timeline-content">
+                            <span class="timeline-date">Jun 2022 - Jul 2022</span>
+                            <h4>Software Engineer Intern <span>@ Betsol</span></h4>
+                            <ul>
+                                <li>Built real-time proctoring capabilities for online tests using AWS S3 in the
+                                    Swiftcode app, ensuring better exam monitoring.</li>
+                                <li>Devised browser compatibility features using Java in Play framework to enhance user
+                                    experience across platforms.</li>
+                            </ul>
+                        </div>
+                        <div class="timeline-slideshow">
+                            <div class="slideshow-image active" style="background-image: url('Betsol.png');"></div>
+                            <div class="slideshow-image" style="background-image: url('Betsol\ team.jpg');"></div>
+                            <div class="slideshow-image" style="background-image: url('Betsol\ Office.jpeg');"></div>
+                            <div class="slideshow-image" style="background-image: url('Betsol\ last\ day.jpg');"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- The Sparks Foundation -->
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <img src="https://miro.medium.com/v2/resize:fit:200/1%2AzUk9tVv_7kOqbhqUdkxFLQ.png"
+                            alt="TSF Logo" />
+                    </div>
+                    <div class="timeline-content-wrapper">
+                        <div class="timeline-content">
+                            <span class="timeline-date">May 2021 - Jun 2021</span>
+                            <h4>Web Development Intern <span>@ The Sparks Foundation</span></h4>
+                            <ul>
+                                <li>Built a responsive payment gateway with seamless transactions and automated email
+                                    receipts.</li>
+                                <li>Used JavaScript frameworks, Bootstrap, HTML5, and CSS3 for performance and mobile
+                                    compatibility.</li>
+                                <li>Mentored 5+ developers through pair programming to improve code quality and
+                                    collaboration.</li>
+                            </ul>
+                        </div>
+                        <div class="timeline-slideshow">
+                            <div class="slideshow-image active" style="background-image: url('TSF.jpg');"></div>
+                            <div class="slideshow-image" style="background-image: url('Payment_Gateway_Diagram.jpg');">
+                            </div>
+                            <div class="slideshow-image"
+                                style="background-image: url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=400&h=300&fit=crop');">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+
+        <!-- Blogs Section -->
         <section id="blogs">
-          <h3>Blogs</h3>
-          <div class="blogs-grid">
-            <div class="blog-card">
-              <img
-                src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*ZZ6EUymPSjSORGHSbLOSRw.jpeg"
-                alt="Blog 1"
-                class="blog-image"
-              />
-              <div class="blog-info">
-                <h4>The AI on the Internet: Can Algorithms Truly “Get” a Meme?</h4>
-                <p>
-                  An experimental dive into whether AI can truly grasp the humor, irony, and cultural depth behind internet memes.
-                </p>
-                <a href="https://medium.com/@anaswara.raghuthaman/the-ai-on-the-internet-can-algorithms-truly-get-a-meme-1e9169dc45dc" target="_blank">Medium Link</a>
-              </div>
-            </div>
+            <h3>Blogs</h3>
+            <div class="blogs-grid">
+                <!-- Blog 1 -->
+                <div class="blog-card">
+                    <img src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*ZZ6EUymPSjSORGHSbLOSRw.jpeg"
+                        alt="Blog 1" class="blog-image">
+                    <div class="blog-info">
+                        <h4>The AI on the Internet: Can Algorithms Truly “Get” a Meme?</h4>
+                        <p>An experimental dive into whether AI can truly grasp the humor, irony, and cultural depth
+                            behind internet memes.</p>
+                        <a href="https://medium.com/@anaswara.raghuthaman/the-ai-on-the-internet-can-algorithms-truly-get-a-meme-1e9169dc45dc"
+                            target="_blank">Read on Medium →</a>
+                    </div>
+                </div>
 
-            <div class="blog-card">
-              <img
-                src="https://miro.medium.com/v2/resize:fit:720/format:webp/0*SAryFH3p7K4K-5p-.png"
-                alt="Blog 2"
-                class="blog-image"
-              />
-              <div class="blog-info">
-                <h4>Mind the Gap: Our Journey into CLIP Embeddings and the Modality Challenge</h4>
-                <p>
-                  Exploring how CLIP aligns images and text by experimenting with embeddings, cosine similarity, and the “modality gap.
-                </p>
-                <a href="https://medium.com/@anaswara.raghuthaman/mind-the-gap-our-journey-into-clip-embeddings-and-the-modality-challenge-eaa9763657b3" target="_blank">Medium Link</a>
-              </div>
-            </div>
+                <!-- Blog 2 -->
+                <div class="blog-card">
+                    <img src="https://miro.medium.com/v2/resize:fit:720/format:webp/0*SAryFH3p7K4K-5p-.png" alt="Blog 2"
+                        class="blog-image">
+                    <div class="blog-info">
+                        <h4>Mind the Gap: Our Journey into CLIP Embeddings</h4>
+                        <p>Exploring how CLIP aligns images and text by experimenting with embeddings, cosine
+                            similarity, and the “modality gap”.</p>
+                        <a href="https://medium.com/@anaswara.raghuthaman/mind-the-gap-our-journey-into-clip-embeddings-and-the-modality-challenge-eaa9763657b3"
+                            target="_blank">Read on Medium →</a>
+                    </div>
+                </div>
 
-            <div class="blog-card">
-              <img
-                src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*RSdEw0g8gXhzeLpyJSJ6-g.jpeg"
-                alt="Blog 3"
-                class="blog-image"
-              />
-              <div class="blog-info">
-                <h4>Unveiling the Hidden World — Calibrating Real-World Cameras and Understanding Their Uncertainties</h4>
-                <p>
-                  Calibrating real-world webcams to uncover their exact GPS positions while exploring uncertainty through Leave-One-Out and noise analysis.
-                </p>
-                <a href="https://medium.com/@anaswara.raghuthaman/blog-post-unveiling-the-hidden-world-calibrating-real-world-cameras-and-understanding-their-511e475f8cba" target="_blank">Medium Link</a>
-              </div>
+                <!-- Blog 3 -->
+                <div class="blog-card">
+                    <img src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*RSdEw0g8gXhzeLpyJSJ6-g.jpeg"
+                        alt="Blog 3" class="blog-image">
+                    <div class="blog-info">
+                        <h4>Unveiling the Hidden World — Calibrating Real-World Cameras</h4>
+                        <p>Calibrating real-world webcams to uncover their exact GPS positions while exploring
+                            uncertainty through noise analysis.</p>
+                        <a href="https://medium.com/@anaswara.raghuthaman/blog-post-unveiling-the-hidden-world-calibrating-real-world-cameras-and-understanding-their-511e475f8cba"
+                            target="_blank">Read on Medium →</a>
+                    </div>
+                </div>
             </div>
-          </div>
         </section>
 
+
+        <!-- Testimonials Section -->
         <section id="testimonials">
-          <h3>Testimonials</h3>
+            <h3>Testimonials</h3>
 
-          <div class="testimonial-carousel">
-            <button class="nav-btn left-btn">&#10094;</button>
+            <div class="testimonial-carousel">
+                <button class="carousel-btn prev-btn" id="prevTestimonial"
+                    style="left: -60px; background: transparent; border: 1px solid var(--accent); color: var(--accent);">❮</button>
 
-            <div class="testimonial-wrapper">
-              <div class="testimonial-track">
-                <div class="testimonial" data-index="0">
-                  <div class="testimonial-header">
-                    <img src="Temba Siwela.jpeg" alt="Temba Siwela" class="profile">
-                    <div>
-                      <h4>Temba Siwela</h4>
-                      <p><i>Principal Consultant at Oracle, UK</i></p>
+                <div class="testimonial-wrapper">
+                    <div class="testimonial-track" id="testimonialTrack">
+
+                        <!-- 1. Temba -->
+                        <div class="testimonial">
+                            <div class="testimonial-header">
+                                <img src="Temba Siwela.jpeg" alt="Temba Siwela" class="profile">
+                                <div>
+                                    <h4>Temba Siwela</h4>
+                                    <p>Principal Consultant at Oracle, UK</p>
+                                </div>
+                            </div>
+                            <div class="testimonial-text">
+                                "I've had the pleasure of working with Anaswara at Oracle, and from the moment you meet
+                                her, you're immediately struck by her enthusiasm. She is consistently positive,
+                                cheerful, and a true delight to work with... Anaswara played an integral role in
+                                multiple concurrent projects, and her involvement was key to our team's outstanding
+                                success."
+                            </div>
+                        </div>
+
+                        <!-- 2. Chris -->
+                        <div class="testimonial">
+                            <div class="testimonial-header">
+                                <img src="Chris Nyame.jpeg" alt="Chris Nyame" class="profile">
+                                <div>
+                                    <h4>Chris Nyame</h4>
+                                    <p>Principal Consultant at Oracle Cerner, UK</p>
+                                </div>
+                            </div>
+                            <div class="testimonial-text">
+                                "Anaswara is a thorough professional with a remarkable eye for detail, ensuring that
+                                every task she undertakes is executed flawlessly. Highly reliable and dependable,
+                                Anaswara consistently delivers outstanding results, often exceeding expectations... I
+                                wholeheartedly recommend Anaswara for any challenging role."
+                            </div>
+                        </div>
+
+                        <!-- 3. Meghan -->
+                        <div class="testimonial">
+                            <div class="testimonial-header">
+                                <img src="Meghan.jpeg" alt="Meghan BouHabib" class="profile">
+                                <div>
+                                    <h4>Meghan BouHabib</h4>
+                                    <p>Deputy Director, Communications at IAFF, USA</p>
+                                </div>
+                            </div>
+                            <div class="testimonial-text">
+                                "I had the pleasure of working with Anaswara during her three-month internship with us
+                                this summer, and she was an incredible addition to the team. She jumped right in to
+                                support updates and improvements to iaff.org in WordPress, bringing enthusiasm,
+                                reliability, and a genuine eagerness to learn every step of the way."
+                            </div>
+                        </div>
+
                     </div>
-                  </div>
-                  <div class="testimonial-text-wrapper">
-                    <p class="testimonial-text collapsed">
-                      <i>"I've had the pleasure of working with Anaswara at Oracle, and from the moment you meet her, you're immediately struck by her enthusiasm. She is consistently positive, cheerful, and a true delight to work with..."</i>
-                    </p>
-                    <p class="testimonial-text-full" style="display: none;">
-                      <i>"I've had the pleasure of working with Anaswara at Oracle, and from the moment you meet her, you're immediately struck by her enthusiasm. She is consistently positive, cheerful, and a true delight to work with. <br><br>
-                      
-                      During her time in our <b>International Configuration Centre</b> team, Anaswara consistently delivered exceptional work. She is committed to producing high-quality results and demonstrates a strong work ethic in everything she does. Her communication skills are excellent-clear, transparent, and effective. Anaswara also possesses strong leadership abilities, readily taking charge when necessary and delegating tasks with ease. <br><br>
-                      
-                      I have always been able to rely on Anaswara to deliver solid configuration, well-thought-out analysis and auditing. She is not only a hard worker but also goes above and beyond to support her colleagues and our clients. On numerous occasions, she has demonstrated a willingness to contribute and lend a hand whenever needed. <br><br>
-                      
-                      Anaswara played an integral role in multiple concurrent projects, and her involvement was key to our team's outstanding success. She consistently added value and was a dependable asset to the team. <br><br>
-                      
-                      Anaswara is truly an invaluable asset to any organization, and I have no doubt she will continue to excel in whatever she pursues. I wish her all the best in her studies and future career."</i>
-                    </p>
-                  </div>
-                  <button class="read-more-btn">Read more</button>
                 </div>
 
-                <div class="testimonial" data-index="1">
-                  <div class="testimonial-header">
-                    <img src="Chris Nyame.jpeg" alt="Chris Nyame" class="profile">
-                    <div>
-                      <h4>Chris Nyame</h4>
-                      <p><i>Principal Consultant at Oracle Cerner, UK</i></p>
-                    </div>
-                  </div>
-                  <div class="testimonial-text-wrapper">
-                    <p class="testimonial-text collapsed">
-                      <i>"I have had the pleasure of working closely with Anaswara in our PAS configuration team, and I am consistently impressed by her exceptional abilities. Anaswara is a thorough professional with a remarkable eye for detail..."</i>
-                    </p>
-                    <p class="testimonial-text-full" style="display: none;">
-                      <i>"I have had the pleasure of working closely with Anaswara in our PAS configuration team, and I am consistently impressed by her exceptional abilities. Anaswara is a thorough professional with a remarkable eye for detail, ensuring that every task she undertakes is executed flawlessly. Her dedication to accuracy and quality is truly exquisite, setting a high standard for her peers. <br><br>
-
-                      Highly reliable and dependable, Anaswara consistently delivers outstanding results, often exceeding expectations. Her commitment to excellence is matched by her ability to think critically and solve complex problems, making her an invaluable asset to our team. <br><br>
-
-                      Moreover, Anaswara exhibits strong leadership qualities, demonstrating the potential to be a leader in the making. She effortlessly takes initiative, motivates her colleagues, and contributes to a collaborative and productive work environment.<br><br>
-
-                      I wholeheartedly recommend Anaswara for any challenging role. Her skills, reliability, and leadership potential make her an excellent candidate for growth and success in any organization. <br><br>
-
-                      I will personally miss you being in the team and amongst us. but I wish you the very best on your journey, I have no doubt you will be successful in anything you do."</i>
-                    </p>
-                  </div>
-                  <button class="read-more-btn">Read more</button>
-                </div>
-
-                <div class="testimonial" data-index="2">
-                  <div class="testimonial-header">
-                    <img src="Meghan.jpeg" alt="Meghan BouHabib" class="profile">
-                    <div>
-                      <h4>Meghan BouHabib</h4>
-                      <p><i>Deputy Director, Communications at IAFF, USA</i></p>
-                    </div>
-                  </div>
-                  <div class="testimonial-text-wrapper">
-                    <p class="testimonial-text collapsed">
-                      <i>"I had the pleasure of working with Anaswara during her three-month internship with us this summer, and she was an incredible addition to the team. She jumped right in to support updates and improvements..."</i>
-                    </p>
-                    <p class="testimonial-text-full" style="display: none;">
-                      <i>"I had the pleasure of working with Anaswara during her three-month internship with us this summer, and she was an incredible addition to the team.
-
-                      She jumped right in to support updates and improvements to iaff.org in WordPress, bringing enthusiasm, reliability, and a genuine eagerness to learn every step of the way. 
-                      Anaswara handled every task with professionalism, met deadlines with ease, and quickly became someone we could count on.
-                      
-                      Any team would be lucky to have her. I can't wait to see all the great things she accomplishes next."</i>
-                    </p>
-                  </div>
-                  <button class="read-more-btn">Read more</button>
-                </div>
-              </div>
+                <button class="carousel-btn next-btn" id="nextTestimonial"
+                    style="right: -60px; background: transparent; border: 1px solid var(--accent); color: var(--accent);">❯</button>
             </div>
-
-            <button class="nav-btn right-btn">&#10095;</button>
-
-            <div class="carousel-dots">
-              <span class="dot active"></span>
-              <span class="dot"></span>
-              <span class="dot"></span>
-            </div>
-          </div>
         </section>
 
+
+
+
+        <!-- Achievements Section -->
+        <section id="achievements">
+            <h3>Achievements & Leadership</h3>
+
+            <div class="achievements-grid">
+                <div class="achievement-card awards">
+                    <div class="achievement-icon">🏆</div>
+                    <h4>Awards</h4>
+                    <div class="achievement-list">
+
+                        <div class="achievement-item">
+                            <div class="achievement-name">SEAS Dean's Award</div>
+                            <div class="achievement-org">George Washington University</div>
+                            <p>Acknowledged for academic excellence with 50% scholarship for outstanding
+                                performance in Computer Science program</p>
+                        </div>
+                        <div class="achievement-item">
+                            <div class="achievement-name">Seamless Execution Award</div>
+                            <div class="achievement-org">Oracle - Customer Service Week 2023</div>
+                            <p>Recognized for delivering exceptional performance in high-pressure scenarios
+                                during critical international project deployments</p>
+                        </div>
+                        <div class="achievement-item">
+                            <div class="achievement-name">Academic Excellence</div>
+                            <div class="achievement-org">George Washington University</div>
+                            <p>Maintained high GPA while working full-time and contributing to multiple research
+                                projects</p>
+                        </div>
+                        <div class="achievement-item">
+                            <div class="achievement-name">Innovation Recognition</div>
+                            <div class="achievement-org">Hackathon Participation</div>
+                            <p>Developed award-winning AI solutions in multiple hackathons including Capital
+                                One's Nessie API challenge</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="achievement-card leadership">
+                    <div class="achievement-icon">👥</div>
+                    <h4>Leadership</h4>
+                    <div class="achievement-list">
+                        <div class="achievement-item">
+                            <div class="achievement-name">Team Mentor</div>
+                            <div class="achievement-org">The Sparks Foundation</div>
+                            <p>Mentored 5+ developers through pair programming sessions and code review
+                                processes</p>
+                        </div>
+                        <div class="achievement-item">
+                            <div class="achievement-name">Project Lead</div>
+                            <div class="achievement-org">Oracle Configuration Team</div>
+                            <p>Led multiple concurrent international projects across UK, Australia, and Middle
+                                East with cross-functional teams</p>
+                        </div>
+                        <div class="achievement-item">
+                            <div class="achievement-name">Student Organization Leader</div>
+                            <div class="achievement-org">George Washington University</div>
+                            <p>Organized tech talks and workshops for 100+ students, fostering community
+                                learning and development</p>
+                        </div>
+                        <div class="achievement-item">
+                            <div class="achievement-name">Initiative Driver</div>
+                            <div class="achievement-org">Oracle International Team</div>
+                            <p>Spearheaded process improvement initiatives resulting in 20% reduction in
+                                deployment time</p>
+                        </div>
+                        <div class="achievement-item">
+                            <div class="achievement-name">Knowledge Sharing</div>
+                            <div class="achievement-org">Technical Communities</div>
+                            <p>Regular contributor to tech blogs and community forums, sharing expertise in
+                                full-stack development</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="achievement-card experience">
+                    <div class="achievement-icon">💼</div>
+                    <h4>Key Experience</h4>
+                    <div class="achievement-list">
+                        <div class="achievement-item">
+                            <div class="achievement-name">Global Impact</div>
+                            <div class="achievement-org">Healthcare & Education Sectors</div>
+                            <p>Supported 25,000+ users across multiple countries with mission-critical
+                                applications</p>
+                        </div>
+                        <div class="achievement-item">
+                            <div class="achievement-name">Technical Excellence</div>
+                            <div class="achievement-org">Full-Stack Development</div>
+                            <p>Delivered solutions reducing issues by 20% and improving efficiency by 15% across
+                                all deployed systems</p>
+                        </div>
+                        <div class="achievement-item">
+                            <div class="achievement-name">Research Contributions</div>
+                            <div class="achievement-org">NLP & AI Projects</div>
+                            <p>Contributed to International Development Bank sponsored research using BERT
+                                transformers for document analysis</p>
+                        </div>
+                        <div class="achievement-item">
+                            <div class="achievement-name">Cross-Cultural Collaboration</div>
+                            <div class="achievement-org">International Teams</div>
+                            <p>Successfully managed teams across different time zones and cultural contexts,
+                                ensuring seamless project delivery</p>
+                        </div>
+                        <div class="achievement-item">
+                            <div class="achievement-name">Technology Innovation</div>
+                            <div class="achievement-org">Modern Tech Stack</div>
+                            <p>Pioneered adoption of modern frameworks and best practices, improving code
+                                quality and maintainability</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact Section -->
         <section id="contact">
-          <h3>Contact</h3>
-          <p class="contact-desc">
-            Ready to discuss your next big project or just want to say hello?
-            <br />
-            Feel free to drop me a message or connect via social media.
-          </p>
-          <form class="contact-form" id="contact-form">
-            <input type="text" name="from_name" placeholder="Your Name" required />
-            <input type="email" name="from_email" placeholder="Your Email" required />
-            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
-            <button type="submit" id="submit-btn">
-              <span class="btn-text">Send Message</span>
-              <span class="btn-loading" style="display: none;">Sending...</span>
-            </button>
-            <div class="form-status" id="form-status"></div>
-          </form>
+            <h3>Contact</h3>
+            <p class="contact-desc">
+                Ready to discuss your next big project or just want to say hello?
+                <br />
+                Feel free to drop me a message or connect via social media.
+            </p>
+            <form class="contact-form" id="contact-form">
+                <input type="text" name="from_name" placeholder="Your Name" required />
+                <input type="email" name="from_email" placeholder="Your Email" required />
+                <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                <button type="submit" id="submit-btn" style="color: black !important;">
+                    <span class="btn-text">Send Message</span>
+                    <span class="btn-loading" style="display: none;">Sending...</span>
+                </button>
+                <div class="form-status" id="form-status"></div>
+            </form>
         </section>
 
-        <footer>
-          <p>&copy; 2025 Anaswara Raghuthaman. All Rights Reserved.</p>
-          <p>
-            <a href="https://www.linkedin.com/in/anaswara-r/" target="_blank" rel="noopener">LinkedIn</a> |
-            <a href="https://github.com/Anaswara23" target="_blank" rel="noopener">GitHub</a> |
-            <a href="#contact">Email</a>
-          </p>
-        </footer>
+    </main>
 
-      </div>
-    </div>
-    <div class="macbook-base"></div>
-    <div class="macbook-notch"></div>
-  </div>
+    <!-- EmailJS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 
-  <!-- EmailJS CDN -->
-  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-  <script src="script.js"></script>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
 </body>
+
 </html>
